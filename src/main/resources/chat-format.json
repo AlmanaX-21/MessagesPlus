@@ -1,0 +1,21 @@
+{
+    "owner": {
+        "format": "&8[&cOwner&8] &c%playername%&8: &c%message%",
+        "permission": "messagesplus.owner"
+    },
+    "admin": {
+        "format": "&8[&4Admin&8] &4%playername%&8: &c%message%",
+        "permission": "messagesplus.admin"
+    },
+    "mod": {
+        "format": "&8[&6Mod&8] &6%playername%&8: &e%message%",
+        "permission": "messagesplus.mod"
+    },
+    "vip": {
+        "format": "&8[&bVIP&8] &b%playername%&8: &f%message%",
+        "permission": "messagesplus.vip"
+    },
+    "default": {
+        "format": "&7%playername%: &f%message%"
+    }
+}

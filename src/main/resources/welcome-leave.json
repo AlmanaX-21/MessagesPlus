@@ -1,0 +1,6 @@
+{
+    "first_join_message": "&eWelcome &b%playername%&e to the server for the first time!",
+    "join_message": "&e%playername% &ejoined the game.",
+    "leave_message": "&e%playername% &eleft the game.",
+    "debug": false
+}

@@ -1,0 +1,14 @@
+{
+  "Group": "${group}",
+  "Name": "MessagesPlus",
+  "Version": "${version}",
+  "Description": "${description}",
+  "Authors": [
+    {
+      "Name": "Almana"
+    }
+  ],
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "Main": "me.almana.messagesplus.MessagesPlus"
+}
