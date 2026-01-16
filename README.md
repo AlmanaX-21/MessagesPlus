@@ -1,5 +1,7 @@
 # MessagesPlus
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20Us-7289da?logo=discord&logoColor=white)](https://discord.gg/qm6rvYEXkX)
+
 A comprehensive chat and messaging plugin for Hytale servers, designed to enhance player communication and server announcements completely customizable via JSON.
 
 ## Features
